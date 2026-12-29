@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/berke-coskuner-330b83233/"><img src="https://img.shields.io/badge/LinkedIn-Berke_Coşkuner-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://rentyazilim.com"><img src="https://img.shields.io/badge/Rent_Yazılım-rentyazilim.com-0B162C?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Rent Yazılım"></a>
-  <a href="mailto:coskunerberke@gmail.com"><img src="https://img.shields.io/badge/Email-coskunerberke%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"></a>
+  <a href="mailto:coskunerberke@gmail.com"><img src="https://img.shields.io/badge/Email-coskunerberke%40gmail.com-0B162C?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"></a>
   <a href="#türkçe"><img src="https://img.shields.io/badge/Türkçe_Özet-↓-1E3A5F?style=for-the-badge" alt="Türkçe Özet"></a>
 </p>
 
@@ -17,19 +16,31 @@
 
 ## About Me
 
-I am a **Forward Deployed Engineer–focused Computer Engineering student** at **Ankara Science University** and the **Founder of [Rent Yazılım](https://rentyazilim.com)**. I bridge real client problems and production software—scoping requirements directly with stakeholders, integrating APIs and LLM/multimodal AI workflows, and shipping tested, containerised deployments fast.
+I am a **Forward Deployed Engineer–focused Computer Engineering student** at **Ankara Science University** building production **LLM systems (open-source & commercial)**, multimodal AI pipelines, and rapid client-facing software deployments. I bridge real operational problems and shipped engineering—scoping requirements with stakeholders, integrating models & APIs, and shipping tested, containerised systems end-to-end.
 
-- **Client-Facing Engineering & Rapid Delivery:** Founded [Rent Yazılım](https://rentyazilim.com) and delivered **20+ live production deployments** across 7 Turkish cities—owning technical discovery, architecture, launch, SEO/analytics, and post-launch support.
-- **Applied AI, LLM & Multimodal Pipelines:** Built automated workflow pipelines integrating **Gemini / OpenAI APIs**, **faster-whisper**, **OpenCV**, **n8n**, **Playwright**, **FFmpeg**, and **Telegram human-in-the-loop approvals**.
-- **Production DevOps, CI/CD & Testing Discipline:** Experienced owning single-command **Docker** stacks, **GitHub Actions CI/CD**, **SonarCloud** quality gates, **Playwright E2E**, and large-scale **pytest** evaluation suites (**3,000+ & 1,000+ tests**).
-- **Full-Stack & Internal Tooling:** Building API-first backends (**FastAPI**, **NestJS**, **Express**, **Prisma**, **PostgreSQL**) and modern frontends (**Next.js**, **React**, **TypeScript**, **Astro**) that accelerate operational delivery.
+- **Open-Source & Frontier LLM Systems:** Working across open-weight models (**Qwen**, **Llama**, **DeepSeek**, **Mistral**, **Gemma**) and local/self-hosted inference (**vLLM**, **Ollama**, **Hugging Face**), alongside **Gemini** and **OpenAI** APIs for enterprise & privacy-sensitive deployments.
+- **Multimodal AI & Automation Pipelines:** Built automated workflow pipelines integrating **LLMs**, **faster-whisper**, **OpenCV**, **n8n**, **Playwright**, **FFmpeg**, and **Telegram human-in-the-loop approvals**.
+- **Production DevOps, CI/CD & Testing Discipline:** Experienced owning single-command **Docker** stacks, **GitHub Actions CI/CD**, **SonarCloud** quality gates, **Playwright E2E**, and large-scale **pytest** evaluation suites (**4,000+ automated tests**).
+- **Client-Facing Delivery:** Proven track record leading technical discovery, architecture, and production launches for **20+ real business deployments** across 7 Turkish cities.
 
 ---
 
 ## Core Tech Stack
 
 <p>
-  <strong>AI, LLMs &amp; Automation</strong><br/>
+  <strong>Open-Source LLMs &amp; Self-Hosted Serving</strong><br/>
+  <img src="https://img.shields.io/badge/Qwen-0B162C?style=flat-square&logo=alibabacloud&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Llama-0B162C?style=flat-square&logo=meta&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/DeepSeek-0B162C?style=flat-square&logoColor=818CF8" />
+  <img src="https://img.shields.io/badge/Mistral-0B162C?style=flat-square&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/Gemma-0B162C?style=flat-square&logo=google&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Ollama-0B162C?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/vLLM-0B162C?style=flat-square&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0B162C?style=flat-square&logo=huggingface&logoColor=FFD21E" />
+</p>
+
+<p>
+  <strong>Frontier AI APIs &amp; Automation</strong><br/>
   <img src="https://img.shields.io/badge/Gemini_API-0B162C?style=flat-square&logo=googlegemini&logoColor=38BDF8" />
   <img src="https://img.shields.io/badge/OpenAI_API-0B162C?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-0B162C?style=flat-square&logo=n8n&logoColor=FF6D5A" />
@@ -74,34 +85,34 @@ I am a **Forward Deployed Engineer–focused Computer Engineering student** at *
 
 | Project | Engineering Highlights | Core Stack |
 |---|---|---|
-| [**Dual-Pipeline AI Auto-Clipper (`n8n`)**](https://github.com/CoskunerBerke/n8n) | Dual-channel (TR + Global) multimodal AI automation ingesting live streams via a 2-min ring buffer with a **3-tier quality gate** (FFmpeg/Whisper speech filter → OpenCV AFK/motion filter → Gemini/OpenAI multimodal scoring) and Telegram/PWA approvals. | Python, n8n, Gemini, OpenAI, Whisper, OpenCV, FFmpeg |
+| [**Dual-Pipeline AI Auto-Clipper (`n8n`)**](https://github.com/CoskunerBerke/n8n) | Dual-channel (TR + Global) multimodal AI automation ingesting live streams via a 2-min ring buffer with a **3-tier quality gate** (FFmpeg/Whisper speech filter → OpenCV AFK/motion filter → multimodal LLM scoring) and Telegram/PWA approvals. | Python, n8n, Gemini, OpenAI, Whisper, OpenCV, FFmpeg |
 | [**AFLOS (`v1.0.0`)**](https://github.com/CoskunerBerke/AFLOS) | API-first disaster logistics & aid coordination platform ([live](https://aflos.vercel.app)). Led **DevOps & production release**: single-command Docker Compose stack, GitHub Actions CI/CD, Playwright E2E, SonarCloud quality gates, and Vercel deployment. | Python, FastAPI, Docker, GitHub Actions, Playwright, Vercel |
 | [**Reels AI Factory (`otomasyon_3`)**](https://github.com/CoskunerBerke/otomasyon_3) | Weekly automated short-video production, quality-checking, and multi-platform scheduling pipeline (YouTube, TikTok, Instagram) with Obsidian logs, cloud Telegram approval control plane, and **1,000+ automated tests**. | Python, Playwright, FFmpeg, PostgreSQL, Docker, Railway, pytest |
 | [**trading2**](https://github.com/CoskunerBerke/trading2) | 24/7 paper-trading research & evaluation engine running 8 parallel strategy books with fee/funding/slippage modelling, counterfactual (skipped-signal) evaluation labels, FastAPI dashboard, and **3,000+ pytest tests** *(simulated money only)*. | Python, FastAPI, Pydantic, pandas, Docker, pytest |
 | [**NakitGaraj**](https://github.com/CoskunerBerke/NakitGaraj) | Full-stack used-car valuation & dealer consignment platform: comparable-listing pricing engine turning live market comps into instant cash/consignment offers, paired with an audited role-based dealer CRM. | Next.js 16, React 19, TypeScript, NestJS 11, Prisma, Jest |
 | [**Eksik Web (`maps_proje`)**](https://github.com/CoskunerBerke/maps_proje) | Internal client-discovery & lead-generation CRM built on the **Google Places API (New)** to scan local businesses, classify web presence, track sales calls, and export CRM lists. | React, TypeScript, Node.js, Express, Prisma, SQLite, Vitest |
 | [**Holz Concept 3D Studio (`HolZ`)**](https://github.com/CoskunerBerke/HolZ) | Client-deployed architectural showroom featuring real-photo PBR-textured (`diffuse + Sobel normal`) 360° 3D furniture models and live lighting/material switching. | Next.js, TypeScript, Three.js, React Three Fiber, Framer Motion |
-| [**Rent Yazılım Platform (`locked_in`)**](https://github.com/CoskunerBerke/locked_in) | Production corporate website for [rentyazilim.com](https://rentyazilim.com) built with Astro 5 & React Islands, covered by Vitest unit tests, Playwright E2E tests, and automated CI. | Astro 5, React 19, TypeScript, Vitest, Playwright, CI |
 
 ---
 
-## Client Production Deployments ([Rent Yazılım](https://rentyazilim.com))
+## Experience
 
-Selected end-to-end websites and digital systems delivered across Ankara, Istanbul, İzmir, Antalya, Adana, Eskişehir, and Bartın:
+### Founder & Forward-Deployed Software Engineer — [Rent Yazılım](https://rentyazilim.com)
+*Sep 2026 – Present · Ankara, Türkiye (Remote)*
 
-- **Automotive:** [Quattro Garaj](https://github.com/CoskunerBerke/quattro-garaj) · [AVS Service & Repair](https://github.com/CoskunerBerke/avs) · [ELİTE Auto Garage](https://github.com/CoskunerBerke/eliteautogarage007) · [Doğuş Mercedes](https://github.com/CoskunerBerke/Dogus-Mercedes-55-Samsun)
-- **Healthcare & Aesthetics:** [Atakule Dent](https://github.com/CoskunerBerke/dent_2) · [Dt. Hakan Saylam](https://github.com/CoskunerBerke/dent) · [Sevgi Medlife](https://github.com/CoskunerBerke/sevgimedlife) · [Psk. Dan. İsmail Samet Kasap](https://github.com/CoskunerBerke/pskdanismailsamet)
-- **Architecture, Industry & Commerce:** [Holz Concept](https://github.com/CoskunerBerke/HolZ) · [Güven Aydınlatma](https://github.com/CoskunerBerke/guvenaydinlatma) · [Görkem Ağır Nakliyat](https://github.com/CoskunerBerke/GorkemNakliyat) · [coffeeHUB](https://github.com/CoskunerBerke/coffeehub-) · [Fee-Ka Coffee](https://github.com/CoskunerBerke/coffeefeeka)
+- Owned end-to-end client deployments from technical discovery and scoping to architecture, production launch, technical SEO, and post-launch support for **20+ real business deployments** across 7 Turkish cities.
+- Built internal automation and sales-engineering accelerators including a Google Places API lead-discovery CRM ([`maps_proje`](https://github.com/CoskunerBerke/maps_proje)), a reusable visual site builder ([`Hazir_sablon`](https://github.com/CoskunerBerke/Hazir_sablon)), and [`rentyazilim.com`](https://github.com/CoskunerBerke/locked_in) covered by Vitest, Playwright E2E, and GitHub Actions CI.
+- **Selected client deliveries:** [Holz Concept 3D](https://github.com/CoskunerBerke/HolZ) · [Quattro Garaj](https://github.com/CoskunerBerke/quattro-garaj) · [AVS Service](https://github.com/CoskunerBerke/avs) · [Atakule Dent](https://github.com/CoskunerBerke/dent_2) · [Doğuş Mercedes](https://github.com/CoskunerBerke/Dogus-Mercedes-55-Samsun) · [Güven Aydınlatma](https://github.com/CoskunerBerke/guvenaydinlatma) · [coffeeHUB](https://github.com/CoskunerBerke/coffeehub-)
 
 ---
 
 <h2 id="türkçe">Türkçe Özet</h2>
 
-**Ankara Bilim Üniversitesi Bilgisayar Mühendisliği** öğrencisi ve **[Rent Yazılım](https://rentyazilim.com)** kurucusuyum. Kariyer odağım **Forward Deployed Engineer (FDE)** — müşteri şirketlerin gerçek operasyonel problemlerini sahada analiz edip **LLM / çok modlu yapay zekâ iş akışları**, API entegrasyonları ve uçtan uca yazılım sistemlerini hızla canlıya almak.
+**Ankara Bilim Üniversitesi Bilgisayar Mühendisliği** öğrencisiyim; kariyer odağım **Forward Deployed Engineer (FDE)** olarak şirketlere açık kaynak (**Qwen, Llama, DeepSeek, Mistral · vLLM / Ollama**) ve ticari LLM sistemleri, çok modlu yapay zekâ iş akışları ve uçtan uca yazılım çözümleri kurup canlıya almak.
 
-- **Müşteri Teslimatı:** Rent Yazılım bünyesinde 7+ şehirde 20+ kurumsal işletme için keşiften canlıya alıma uçtan uca yazılım ve web sistemleri teslim ettim.
-- **AI & Otomasyon:** Gemini/OpenAI, Whisper, OpenCV, n8n, Playwright ve Telegram onay hatlarıyla çalışan çok modlu AI üretim pipeline'ları (`n8n`, `otomasyon_3`) geliştirdim.
-- **DevOps & Test Disiplini:** Docker Compose, GitHub Actions CI/CD, SonarCloud, Playwright E2E (`AFLOS` v1.0.0) ve 4.000+ otomatik `pytest` testiyle çalışan sistemler (`trading2`, `otomasyon_3`) kurdum.
+- **Açık Kaynak & Kurumsal LLM Sistemleri:** Qwen, Llama, DeepSeek, Mistral, Ollama ve vLLM ile kapalı devre/yerel model kurulumu + Gemini & OpenAI API entegrasyonları.
+- **AI & Otomasyon Hatları:** LLM + Whisper + OpenCV + n8n + Playwright ve Telegram insan onaylı üretim pipeline'ları (`n8n`, `otomasyon_3`).
+- **DevOps, Test & Müşteri Teslimatı:** Docker Compose, GitHub Actions CI/CD, Playwright E2E (`AFLOS` v1.0.0), 4.000+ `pytest` testi (`trading2`) ve iş deneyimim kapsamında 20+ canlı müşteri projesi.
 
 <p align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Contact Berke Coşkuner" />
