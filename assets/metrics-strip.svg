@@ -1,68 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="Berke Coşkuner Engineering Impact Metrics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="Berke Coşkuner Engineering Impact Metrics">
   <defs>
     <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#071020"/>
-      <stop offset="50%" stop-color="#0C1930"/>
-      <stop offset="100%" stop-color="#071020"/>
+      <stop offset="0%" stop-color="#050B18"/>
+      <stop offset="50%" stop-color="#0C1B36"/>
+      <stop offset="100%" stop-color="#050B18"/>
     </linearGradient>
-    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="sheen1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="sheen2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="mGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E3A5F" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
     <clipPath id="mClip">
-      <rect x="0" y="0" width="1200" height="112" rx="14"/>
+      <rect x="0" y="0" width="1200" height="118" rx="14"/>
     </clipPath>
   </defs>
   <style>
     .f-sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .f-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    @keyframes sweep {
-      0% { transform: translateX(-260px); }
-      100% { transform: translateX(1240px); }
-    }
-    .sweep-line { animation: sweep 4.8s ease-in-out infinite; }
+    @keyframes sweepLR { 0% { transform: translateX(-300px); } 100% { transform: translateX(1260px); } }
+    @keyframes sweepRL { 0% { transform: translateX(1260px); } 100% { transform: translateX(-300px); } }
+    @keyframes glowBar { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    .sw1 { animation: sweepLR 4.2s ease-in-out infinite; }
+    .sw2 { animation: sweepRL 5.4s ease-in-out infinite 1.2s; }
+    .bar-p { animation: glowBar 3.2s ease-in-out infinite; }
   </style>
   <g clip-path="url(#mClip)">
-    <rect x="0" y="0" width="1200" height="112" fill="url(#mBg)"/>
-    <rect class="sweep-line" x="0" y="0" width="240" height="2" fill="url(#sheen)"/>
+    <rect x="0" y="0" width="1200" height="118" fill="url(#mBg)"/>
+    <rect x="0" y="0" width="1200" height="118" fill="url(#mGrid)"/>
+    <rect class="sw1" x="0" y="0" width="320" height="2.5" fill="url(#sheen1)"/>
+    <rect class="sw2" x="0" y="115.5" width="320" height="2.5" fill="url(#sheen2)"/>
 
     <!-- Card 1 -->
-    <g transform="translate(20, 16)">
-      <rect x="0" y="0" width="276" height="80" rx="10" fill="#0B172B" stroke="#1B355A" stroke-width="1"/>
-      <rect x="0" y="14" width="3" height="52" rx="1.5" fill="#38BDF8"/>
-      <text x="18" y="38" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">20+</text>
-      <text x="18" y="57" class="f-sans" font-size="12.5" font-weight="600" fill="#93C5FD">Live Client Deployments</text>
-      <text x="18" y="72" class="f-mono" font-size="10.2" fill="#64748B">Rent Yazılım · 7 Turkish Cities</text>
+    <g transform="translate(20, 18)">
+      <rect x="0" y="0" width="276" height="82" rx="10" fill="#0A162B" fill-opacity="0.92" stroke="#1E3F6E" stroke-width="1"/>
+      <rect class="bar-p" x="0" y="14" width="3.5" height="54" rx="1.5" fill="#38BDF8"/>
+      <text x="18" y="39" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">20+</text>
+      <text x="18" y="58" class="f-sans" font-size="12.5" font-weight="600" fill="#93C5FD">Live Client Deployments</text>
+      <text x="18" y="73" class="f-mono" font-size="10.2" fill="#64748B">Production Systems · 7 Cities</text>
     </g>
 
     <!-- Card 2 -->
-    <g transform="translate(314, 16)">
-      <rect x="0" y="0" width="276" height="80" rx="10" fill="#0B172B" stroke="#1B355A" stroke-width="1"/>
-      <rect x="0" y="14" width="3" height="52" rx="1.5" fill="#60A5FA"/>
-      <text x="18" y="38" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">4,000+</text>
-      <text x="18" y="57" class="f-sans" font-size="12.5" font-weight="600" fill="#93C5FD">Automated pytest Tests</text>
-      <text x="18" y="72" class="f-mono" font-size="10.2" fill="#64748B">trading2 &amp; Reels AI Factory</text>
+    <g transform="translate(314, 18)">
+      <rect x="0" y="0" width="276" height="82" rx="10" fill="#0A162B" fill-opacity="0.92" stroke="#1E3F6E" stroke-width="1"/>
+      <rect class="bar-p" x="0" y="14" width="3.5" height="54" rx="1.5" fill="#60A5FA"/>
+      <text x="18" y="39" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">4,000+</text>
+      <text x="18" y="58" class="f-sans" font-size="12.5" font-weight="600" fill="#93C5FD">Automated pytest Tests</text>
+      <text x="18" y="73" class="f-mono" font-size="10.2" fill="#64748B">Evaluation &amp; Pipeline Reliability</text>
     </g>
 
     <!-- Card 3 -->
-    <g transform="translate(608, 16)">
-      <rect x="0" y="0" width="276" height="80" rx="10" fill="#0B172B" stroke="#1B355A" stroke-width="1"/>
-      <rect x="0" y="14" width="3" height="52" rx="1.5" fill="#818CF8"/>
-      <text x="18" y="38" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">3-Tier</text>
-      <text x="18" y="57" class="f-sans" font-size="12.5" font-weight="600" fill="#C7D2FE">Multimodal AI Quality Gate</text>
-      <text x="18" y="72" class="f-mono" font-size="10.2" fill="#64748B">Gemini · OpenAI · Whisper · OpenCV</text>
+    <g transform="translate(608, 18)">
+      <rect x="0" y="0" width="276" height="82" rx="10" fill="#0A162B" fill-opacity="0.92" stroke="#1E3F6E" stroke-width="1"/>
+      <rect class="bar-p" x="0" y="14" width="3.5" height="54" rx="1.5" fill="#818CF8"/>
+      <text x="18" y="39" class="f-sans" font-size="25" font-weight="800" fill="#F8FAFC">Open &amp; API</text>
+      <text x="18" y="58" class="f-sans" font-size="12.5" font-weight="600" fill="#C7D2FE">LLM &amp; Multimodal Stack</text>
+      <text x="18" y="73" class="f-mono" font-size="10.2" fill="#64748B">Qwen · Llama · DeepSeek · Gemini</text>
     </g>
 
     <!-- Card 4 -->
-    <g transform="translate(902, 16)">
-      <rect x="0" y="0" width="278" height="80" rx="10" fill="#0B172B" stroke="#1B355A" stroke-width="1"/>
-      <rect x="0" y="14" width="3" height="52" rx="1.5" fill="#10B981"/>
-      <text x="18" y="38" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">v1.0.0</text>
-      <text x="18" y="57" class="f-sans" font-size="12.5" font-weight="600" fill="#6EE7B7">Full-Stack Docker &amp; CI/CD</text>
-      <text x="18" y="72" class="f-mono" font-size="10.2" fill="#64748B">AFLOS · Playwright E2E · SonarCloud</text>
+    <g transform="translate(902, 18)">
+      <rect x="0" y="0" width="278" height="82" rx="10" fill="#0A162B" fill-opacity="0.92" stroke="#1E3F6E" stroke-width="1"/>
+      <rect class="bar-p" x="0" y="14" width="3.5" height="54" rx="1.5" fill="#10B981"/>
+      <text x="18" y="39" class="f-sans" font-size="27" font-weight="800" fill="#F8FAFC">v1.0.0</text>
+      <text x="18" y="58" class="f-sans" font-size="12.5" font-weight="600" fill="#6EE7B7">Full-Stack Docker &amp; CI/CD</text>
+      <text x="18" y="73" class="f-mono" font-size="10.2" fill="#64748B">AFLOS · Playwright E2E · SonarCloud</text>
     </g>
 
-    <rect x="0.75" y="0.75" width="1198.5" height="110.5" rx="13.5" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="116.5" rx="13.5" fill="none" stroke="#1E40AF" stroke-opacity="0.7" stroke-width="1.5"/>
   </g>
 </svg>
